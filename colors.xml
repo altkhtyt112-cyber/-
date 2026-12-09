@@ -1,0 +1,5 @@
+<resources>
+    <color name="bg_dark">#12163A</color><color name="primary">#4F46E5</color>
+    <color name="gold">#F5B942</color><color name="bg">#F4F5FB</color>
+    <color name="ink">#1B1F3B</color><color name="white">#FFFFFF</color>
+</resources>

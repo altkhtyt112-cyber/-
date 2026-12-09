@@ -1,0 +1,22 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="6dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
+    app:cardCornerRadius="18dp" app:cardElevation="2dp" app:cardBackgroundColor="@color/white">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/tvText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="17sp" android:textColor="@color/ink" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="6dp">
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/sw"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="مفعّلة"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnEdit"
+                style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="تعديل"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnDel"
+                style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="حذف" android:textColor="#D32F2F"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
